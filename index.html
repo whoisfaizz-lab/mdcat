@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MDCAT JUNOON (جنون) - Future Doctors</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* --- MEDICAL THEME VARIABLES --- */
+        :root {
+            --scrubs-green: #34d399; /* Emerald-400 */
+            --heartbeat-red: #f43f5e; /* Rose-500 */
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617; /* Deep Dark Blue */
+            color: #e2e8f0;
+            scroll-behavior: smooth;
+            /* ECG Monitor Grid Background */
+            background-image: 
+                linear-gradient(rgba(16, 185, 129, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(16, 185, 129, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        /* --- "LUB-DUB" HEARTBEAT ANIMATION --- */
+        @keyframes heartbeat {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.4); }
+            15% { transform: scale(1.05); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(244, 63, 94, 0); }
+            60% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+        .animate-lub-dub {
+            animation: heartbeat 2s infinite;
+        }
+
+        /* Dark Header with Medical Glass Effect */
+        .dark-header {
+            background-color: rgba(2, 6, 23, 0.95);
+            border-bottom: 1px solid rgba(52, 211, 153, 0.2); /* Emerald border */
+            backdrop-filter: blur(10px);
+        }
+
+        /* Feature Card: Medical File Style */
+        .feature-card-hover {
+            transition: all 0.3s ease-out;
+            background: linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 1) 100%);
+            border: 1px solid rgba(52, 211, 153, 0.1);
+        }
+        .feature-card-hover:hover {
+            transform: translateY(-5px);
+            border-color: var(--scrubs-green);
+            box-shadow: 0 10px 40px -10px rgba(52, 211, 153, 0.2);
+        }
+
+        /* ECG Line Divider */
+        .ecg-line {
+            height: 50px;
+            width: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 150' preserveAspectRatio='none'%3E%3Cpath d='M0,75 L100,75 L110,40 L130,110 L150,75 L200,75 L210,10 L240,140 L260,75 L500,75' fill='none' stroke='%2334d399' stroke-width='2' vector-effect='non-scaling-stroke' opacity='0.3'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Header -->
+    <header class="dark-header sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-white tracking-widest flex items-center gap-2">
+                <span class="text-emerald-400 text-3xl">+</span> Examify <span class="text-emerald-400">| JUNOON</span>
+            </h1>
+            <!-- WhatsApp Link -->
+            <a href="https://wa.me/923108447871?text=Hi%2C%20I%20want%20to%20join%20the%20MDCAT%20Prep%20Batch%20'JUNOON'." 
+                target="_blank" 
+                class="px-6 py-2 text-sm font-bold text-slate-900 bg-emerald-400 rounded-full hover:bg-emerald-300 transition shadow-[0_0_15px_rgba(52,211,153,0.4)]">
+                Enroll Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-12 pb-20 relative overflow-hidden">
+        
+        <!-- Background Glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-emerald-500/10 rounded-full blur-[100px] -z-10"></div>
+
+        <!-- 1. Hero Section -->
+        <section class="max-w-5xl mx-auto text-center px-4 mb-16 relative">
+            
+            <div class="inline-flex items-center gap-2 bg-emerald-900/30 px-5 py-2 rounded-full mb-6 border border-emerald-500/30 backdrop-blur-sm">
+                <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+                <p class="text-sm font-bold text-emerald-300 uppercase tracking-widest">Future Doctors Only</p>
+            </div>
+            
+            <h2 class="text-6xl md:text-7xl font-black leading-tight text-white mb-2 tracking-tight">
+                <span class="text-emerald-400 drop-shadow-[0_0_15px_rgba(52,211,153,0.5)]">JUNOON</span> BATCH
+            </h2>
+            
+            <!-- Red "Passion" Subheading -->
+            <p class="text-3xl font-serif italic text-rose-500 mb-6 font-bold" style="text-shadow: 0 0 20px rgba(244,63,94,0.3);">
+                (Your Diagnosis: Success)
+            </p>
+
+            <p class="text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                The <span class="text-white font-semibold">MDCAT</span> is not just a test; it's a vital sign of your future. Train with surgical precision and clinical focus.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4 mb-10">
+                <div class="bg-slate-900/80 p-5 rounded-xl border-l-4 border-emerald-500 shadow-lg backdrop-blur-sm min-w-[180px]">
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-wider">Start Date</p>
+                    <p class="text-2xl font-bold text-white">1st February 2026</p>
+                </div>
+                <div class="bg-slate-900/80 p-5 rounded-xl border-l-4 border-rose-500 shadow-lg backdrop-blur-sm min-w-[180px]">
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-wider">Fee</p>
+                    <p class="text-2xl font-bold text-rose-400">Rs. 4000<span class="text-sm text-slate-400 font-normal">/mo</span></p>
+                </div>
+            </div>
+
+            <!-- Heartbeat CTA Button -->
+            <a href="https://wa.me/923108447871?text=Hi%2C%20I%20want%20to%20join%20the%20MDCAT%20Prep%20Batch%20'JUNOON'." 
+                target="_blank" 
+                class="group relative inline-flex items-center justify-center px-12 py-5 text-xl font-black text-white bg-rose-600 rounded-full hover:bg-rose-500 transition-all duration-300 animate-lub-dub">
+                <span class="absolute inset-0 w-full h-full rounded-full border-2 border-white/20 scale-105 group-hover:scale-110 transition-transform"></span>
+                <svg class="w-6 h-6 mr-3 animate-pulse" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                Secure Your Seat
+            </a>
+        </section>
+
+        <!-- ECG Divider -->
+        <div class="max-w-7xl mx-auto opacity-50">
+            <div class="ecg-line"></div>
+        </div>
+
+        <!-- 2. Core Features Section -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
+            <h3 class="text-4xl font-extrabold text-white text-center mb-4">The Treatment Plan</h3>
+            <p class="text-slate-400 text-center mb-16 max-w-2xl mx-auto">A comprehensive curriculum designed to optimize your academic health.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Feature 1 -->
+                <div class="feature-card-hover bg-slate-800/50 p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <svg class="w-24 h-24 text-emerald-500" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-8.5 13.5c-2.5 0-4.5-2-4.5-4.5s2-4.5 4.5-4.5 4.5 2 4.5 4.5-2 4.5-4.5 4.5z"/></svg>
+                    </div>
+                    <div class="w-12 h-12 bg-emerald-900/50 rounded-lg flex items-center justify-center mb-4 border border-emerald-500/30">
+                        <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">Clinical Concepts</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">Deep-dive lectures connecting textbook biology to real-world medical applications.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card-hover bg-slate-800/50 p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <svg class="w-24 h-24 text-rose-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    </div>
+                    <div class="w-12 h-12 bg-rose-900/30 rounded-lg flex items-center justify-center mb-4 border border-rose-500/30">
+                        <svg class="w-6 h-6 text-rose-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-rose-400 transition-colors">Heartbeat Mocks</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">Full-length simulation exams designed to test your knowledge under high pressure.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card-hover bg-slate-800/50 p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <svg class="w-24 h-24 text-emerald-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14 17H4v2h10v-2zm6-8H4v2h16V9zM4 15h16v-2H4v2zM4 5v2h16V5H4z"/></svg>
+                    </div>
+                    <div class="w-12 h-12 bg-emerald-900/50 rounded-lg flex items-center justify-center mb-4 border border-emerald-500/30">
+                        <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2m-9 0V3h4v2m-4 0h4"/></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">Surgical Notes</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">Precise, high-yield notes that cut out the fluff and focus purely on what the examiner asks.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card-hover bg-slate-800/50 p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 bg-emerald-900/50 rounded-lg flex items-center justify-center mb-4 border border-emerald-500/30">
+                        <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">Chemistry Lab</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">Master organic and inorganic chemistry with reaction mechanisms explained simply.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card-hover bg-slate-800/50 p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 bg-emerald-900/50 rounded-lg flex items-center justify-center mb-4 border border-emerald-500/30">
+                        <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">Physics Vital Signs</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">Solve complex physics problems in seconds using our "Rapid Diagnosis" shortcut methods.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card-hover bg-slate-800/50 p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 bg-rose-900/30 rounded-lg flex items-center justify-center mb-4 border border-rose-500/30">
+                        <svg class="w-6 h-6 text-rose-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-rose-400 transition-colors">Error Analysis</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">We dissect your wrong answers (biopsy) to understand WHY you missed them and fix the root cause.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Final CTA Banner -->
+        <section class="mt-20 py-16 bg-gradient-to-t from-slate-900 to-slate-950 border-t border-emerald-900/50 relative">
+            <div class="max-w-4xl mx-auto text-center px-4 relative z-10">
+                <!-- UPDATED HEADER TEXT -->
+                <h3 class="text-3xl md:text-4xl font-extrabold text-white mb-4">Your Medical Future Begins Now.</h3>
+                <!-- UPDATED BODY TEXT -->
+                <p class="text-lg text-slate-400 mb-10">This is the critical final stage of preparation. Secure your place to begin your rigorous training and don't let this opportunity flatline.</p>
+                
+                <a href="https://wa.me/923108447871?text=Hi%2C%20I%20want%20to%20join%20the%20MDCAT%20Prep%20Batch%20'JUNOON'." 
+                    target="_blank" 
+                    class="inline-flex items-center justify-center px-10 py-4 text-lg font-bold text-slate-900 bg-emerald-400 rounded-lg hover:bg-emerald-300 transition-all transform hover:scale-105 shadow-[0_0_30px_rgba(52,211,153,0.3)]">
+                    <!-- UPDATED BUTTON TEXT -->
+                    Enroll & Secure Your Future
+                </a>
+            </div>
+            <!-- Background Decoration -->
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-emerald-500 to-transparent opacity-50"></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm text-slate-500 font-mono">&copy; 2025 JUNOON Medical Batch. A part of Examify.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
